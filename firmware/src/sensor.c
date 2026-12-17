@@ -1,9 +1,20 @@
 #include "sensor.h"
 
+static float moisture = 50.0f;
+
 float get_soil_moisture(void) {
-    //placeholder for the actual sensor reading logic
-    return 42.5f; 
+    
+
+    moisture -= 5.0f;
+    if (moisture < 0)
+        moisture = 0;
+    return moisture;
 }
+
+void water_soil(void){
+    moisture = 90.0f;
+}
+
 
 SoilStatus check_soil_moisture(float moisture){
 

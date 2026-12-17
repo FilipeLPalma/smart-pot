@@ -12,4 +12,6 @@ SoilStatus check_soil_moisture(float moisture);
 
 float get_soil_moisture(void);
 
+void water_soil(void);
+
 #endif 
